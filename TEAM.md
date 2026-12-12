@@ -4,7 +4,7 @@
 
 - Tên nhóm:
 - Lớp / Level:
-- Repo nhóm: `K5-<Level>-DAY26-<TenNhom>-SequenceTrackingID`
+- Repo nhóm: `K5-L2L3-Lab-Day26-1836-SequenceTrackingID`
 
 ## Thành viên
 
@@ -12,12 +12,12 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 
 | STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ---- | ----- | ------------ | ------- |
-|   1 | ...    | ...  | ...   | 0–4          | Trưởng nhóm |
-|   2 | ...    | ...  | ...   | 4–9          | Giữ guideline |
-|   3 | ...    | ...  | ...   | 9–15         | Giữ sổ ID |
-|   4 | ...    | ...  | ...   | 15–24        | QC (kiêm viết báo cáo & kiểm hướng/kích thước nếu nhóm 4) |
-
-*(Nếu nhóm 5 hoặc 6 người, thêm dòng 5, 6 và cập nhật cột `Khúc (frame)` đúng theo bảng chia khúc trong `PHOI_HOP.md`.)*
+|   1 | Ngo Tri Anh | ... | ... | 0–3   | Trưởng nhóm |
+|   2 | Nguyễn Quốc Vương | ... | ... | 3–6   | Giữ sổ ID, ghép tệp, viết báo cáo nhóm |
+|   3 | Dũng Nguyễn | ... | ... | 6–9   | Giữ guideline |
+|   4 | Trần Khánh Chi | ... | ... | 9–12  | QC |
+|   5 | Kiều Xuân Bắc | ... | ... | 12–17 | Kiểm hướng và kích thước |
+|   6 | Nguyễn Thái Dương | ... | ... | 17–24 | Kiểm chỗ nối sau khi ghép |
 
 ## Cá nhân
 
@@ -29,8 +29,38 @@ report/team/<MSSV>_<HoTen>.md
 
 Ví dụ: `report/team/20241234_NguyenVanAn.md`.
 
-### <HoVaTen>-<MSSV>
+### STT 1: Ngo Tri Anh
 
-- **STT & khúc phụ trách:** ...
-- **Vai trò & phần việc cụ thể:** ...
-- **Bằng chứng:** `nop_bai/p1/goc/<số>.json`, `nop_bai/p2/goc/<số>.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+- **STT & khúc phụ trách:** 1, frame 0–3
+- **Vai trò & phần việc cụ thể:** Trưởng nhóm: `TEAM.md`, quản lý repo, nộp form Phase 1; gán và tracking khúc của mình; kiểm chéo khúc người 2.
+- **Bằng chứng:** `nop_bai/p1/goc/1.json`, `nop_bai/p2/goc/1.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+
+### STT 2: Nguyễn Quốc Vương
+
+- **STT & khúc phụ trách:** 2, frame 3–6
+- **Vai trò & phần việc cụ thể:** Giữ sổ ID (`SO_ID.csv`), ghép tệp và tự kiểm (`tools/ghep.py`, `tools/kiem_tra.py`), viết `report/team/group_report.md`; gán và tracking khúc của mình; kiểm chéo khúc người 3.
+- **Bằng chứng:** `nop_bai/p1/goc/2.json`, `nop_bai/p2/goc/2.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+
+### STT 3: Dũng Nguyễn
+
+- **STT & khúc phụ trách:** 3, frame 6–9
+- **Vai trò & phần việc cụ thể:** Giữ guideline (`QUYET_DINH.md`); gán và tracking khúc của mình; kiểm chéo khúc người 4.
+- **Bằng chứng:** `nop_bai/p1/goc/3.json`, `nop_bai/p2/goc/3.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+
+### STT 4: Trần Khánh Chi
+
+- **STT & khúc phụ trách:** 4, frame 9–12
+- **Vai trò & phần việc cụ thể:** QC (`KIEM_CHEO.md`); gán và tracking khúc của mình; kiểm chéo khúc người 5.
+- **Bằng chứng:** `nop_bai/p1/goc/4.json`, `nop_bai/p2/goc/4.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+
+### STT 5: Kiều Xuân Bắc
+
+- **STT & khúc phụ trách:** 5, frame 12–17
+- **Vai trò & phần việc cụ thể:** Kiểm hướng và kích thước ở frame gối và trong `khac_biet*.csv`; gán và tracking khúc của mình; kiểm chéo khúc người 6.
+- **Bằng chứng:** `nop_bai/p1/goc/5.json`, `nop_bai/p2/goc/5.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
+
+### STT 6: Nguyễn Thái Dương
+
+- **STT & khúc phụ trách:** 6, frame 17–24
+- **Vai trò & phần việc cụ thể:** Kiểm chỗ nối sau khi ghép; gán và tracking khúc của mình; kiểm chéo khúc người 1.
+- **Bằng chứng:** `nop_bai/p1/goc/6.json`, `nop_bai/p2/goc/6.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
