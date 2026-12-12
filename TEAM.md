@@ -16,7 +16,7 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 |   2 | Nguyễn Quốc Vương | ... | ... | 3–6   | Giữ sổ ID, ghép tệp, viết báo cáo nhóm |
 |   3 | Dũng Nguyễn | ... | ... | 6–9   | Giữ guideline |
 |   4 | Trần Khánh Chi | ... | ... | 9–12  | QC |
-|   5 | Kiều Xuân Bắc | ... | ... | 12–17 | Kiểm hướng và kích thước |
+|   5 | Kiều Xuân Bắc | 2A202603317 | Kieubac2006@gmail.com | 12–17 | Kiểm hướng và kích thước |
 |   6 | Nguyễn Thái Dương | ... | ... | 17–24 | Kiểm chỗ nối sau khi ghép |
 
 ## Cá nhân
