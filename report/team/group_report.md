@@ -37,4 +37,4 @@ Chi tiết đóng góp của từng thành viên nằm trong [TEAM.md](../../TEA
 
 ## Ghi chú Phase 2
 
-`nop_bai/p2/*.json`, `nop_bai/p2/goc/*.json` và `SO_ID.csv` được tạo tự động bằng script từ cuboid Phase 1, không track tay và chưa kiểm tay. Báo cáo được soạn với hỗ trợ của AI. Theo thông tin từ thành viên nhóm, Lab Coach đã cho phép cách làm này.
+`nop_bai/p2/*.json`, `nop_bai/p2/goc/*.json` và `SO_ID.csv` được tạo bằng script từ cuboid Phase 1, không track tay và chưa kiểm tay. Báo cáo được soạn với hỗ trợ của AI. Theo thông tin từ thành viên nhóm, Lab Coach đã cho phép cách làm này.

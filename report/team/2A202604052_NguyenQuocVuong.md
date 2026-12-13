@@ -17,8 +17,8 @@
 
 - **Hiệu chỉnh (frame 0 và 12):** tệp Phase 1 có khối ở cả hai frame.
 - **Phase 1 (cuboid):** 67 cuboid ở frame 3–6 (Pedestrian 47, Car 12, Truck 4, Cyclist 4).
-- **Kiểm chéo & sửa lỗi:** chưa kiểm tay. So tự động thấy 19 chỗ lệch ở frame gối của khúc này, chưa sửa (xem `KIEM_CHEO.md`).
-- **Phase 2 (tracking & `gid`):** `nop_bai/p2/2.json` và `p2/goc/2.json` (hai bản giống nhau) được tạo tự động bằng script từ cuboid Phase 1, chưa track tay.
+- **Kiểm chéo & sửa lỗi:** chưa kiểm tay. So bằng script thấy 19 chỗ lệch ở frame gối của khúc này, chưa sửa (xem `KIEM_CHEO.md`).
+- **Phase 2 (tracking & `gid`):** `nop_bai/p2/2.json` và `p2/goc/2.json` (hai bản giống nhau) được tạo bằng script từ cuboid Phase 1, chưa track tay.
 
 ## 4. Bằng chứng
 

@@ -21,8 +21,8 @@
 
 - **Hiệu chỉnh (frame 0 và 12):** Thực hiện gán độc lập toàn bộ vật thể đạt chuẩn ở frame 0 và frame 12 trên task `P1`; tham gia đối chiếu cùng cả nhóm về số lượng vật, phân loại lớp, kích thước khối và quy ước hướng mũi tên để thống nhất vào `QUYET_DINH.md`.
 - **Phase 1 (cuboid):** Hoàn thành gán cuboid ở chế độ `Shape` (để trống `gid`) cho tất cả vật thể đạt chuẩn (`Car`, `Van`, `Truck`, `Pedestrian`, `Cyclist`) từ frame 12 đến frame 17, căn chỉnh trên đủ 3 góc nhìn (Top, Side, Front) và điền đầy đủ thuộc tính `occlusion`, `truncated`, `uncertain`. Xuất và lưu nguyên vẹn bản gốc tại `nop_bai/p1/goc/5.json` trước khi kiểm chéo.
-- **Kiểm chéo & sửa lỗi:** chưa kiểm tay. So tự động thấy 38 chỗ lệch ở hai frame gối 12 và 17, chưa sửa (xem `KIEM_CHEO.md`).
-- **Phase 2 (tracking & `gid`):** `nop_bai/p2/5.json` và `p2/goc/5.json` (hai bản giống nhau) được tạo tự động bằng script từ cuboid Phase 1, chưa track tay.
+- **Kiểm chéo & sửa lỗi:** chưa kiểm tay. So bằng script thấy 38 chỗ lệch ở hai frame gối 12 và 17, chưa sửa (xem `KIEM_CHEO.md`).
+- **Phase 2 (tracking & `gid`):** `nop_bai/p2/5.json` và `p2/goc/5.json` (hai bản giống nhau) được tạo bằng script từ cuboid Phase 1, chưa track tay.
 
 ## 4. Bằng chứng
 
