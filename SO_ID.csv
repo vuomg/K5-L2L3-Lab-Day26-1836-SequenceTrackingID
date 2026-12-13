@@ -1,1 +1,38 @@
 gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
+1,Car,script tu noi; x=15.7 y=6.1,0,24,1
+2,Pedestrian,script tu noi; x=11.8 y=-5.0,0,24,1
+3,Pedestrian,script tu noi; x=11.7 y=-5.9,0,24,1
+4,Pedestrian,script tu noi; x=11.9 y=-6.8,0,24,1
+5,Pedestrian,script tu noi; x=11.8 y=-7.5,0,24,1
+6,Pedestrian,script tu noi; x=11.4 y=-8.2,0,24,1
+7,Pedestrian,script tu noi; x=-6.6 y=-5.5,0,24,1
+8,Pedestrian,script tu noi; x=-17.0 y=-5.0,0,24,1
+9,Pedestrian,script tu noi; x=-17.2 y=-4.2,0,24,1
+10,Pedestrian,script tu noi; x=-27.2 y=2.2,0,6,1
+11,Truck,script tu noi; x=25.6 y=0.3,0,12,1
+12,Car,script tu noi; x=23.7 y=6.2,0,24,1
+13,Pedestrian,script tu noi; x=-6.5 y=-4.7,0,24,1
+14,Pedestrian,script tu noi; x=-11.2 y=20.2,0,6,1
+15,Car,script tu noi; x=40.7 y=3.2,0,24,1
+16,Pedestrian,script tu noi; x=19.7 y=-9.1,0,6,1
+17,Cyclist,script tu noi; x=25.4 y=4.1,4,24,2
+18,Pedestrian,script tu noi; x=-25.0 y=5.3,10,12,4
+19,Pedestrian,script tu noi; x=-9.1 y=22.5,10,24,4
+20,Pedestrian,script tu noi; x=22.3 y=-9.1,10,24,4
+21,Car,script tu noi; x=32.0 y=6.3,13,18,5
+22,Pedestrian,script tu noi; x=31.7 y=-3.7,13,24,5
+23,Pedestrian,script tu noi; x=32.0 y=-4.5,13,24,5
+24,Pedestrian,script tu noi; x=31.9 y=-5.2,13,24,5
+25,Pedestrian,script tu noi; x=-24.0 y=8.4,18,24,6
+26,Truck,script tu noi; x=40.8 y=0.4,18,24,6
+27,Car,script tu noi; x=39.1 y=6.6,19,24,6
+28,Car,script tu noi; x=31.6 y=6.9,19,24,6
+29,Cyclist,script tu noi; chi co o frame goi; x=26.5 y=4.1,3,3,2
+30,Pedestrian,script tu noi; chi co o frame goi; x=-25.1 y=4.8,9,9,4
+31,Pedestrian,script tu noi; chi co o frame goi; x=32.3 y=-5.3,12,12,5
+32,Pedestrian,script tu noi; chi co o frame goi; x=32.2 y=-3.7,12,12,5
+33,Pedestrian,script tu noi; chi co o frame goi; x=32.4 y=-4.5,12,12,5
+34,Car,script tu noi; chi co o frame goi; x=31.8 y=6.3,12,12,5
+35,Pedestrian,script tu noi; chi co o frame goi; x=-24.0 y=8.0,17,17,6
+36,Car,script tu noi; chi co o frame goi; x=33.1 y=6.9,17,17,6
+37,Truck,script tu noi; chi co o frame goi; x=39.8 y=0.4,17,17,6

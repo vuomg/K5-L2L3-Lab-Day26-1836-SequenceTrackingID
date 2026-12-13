@@ -8,26 +8,22 @@
 
 ## 2. Quy trình phối hợp và hiệu chỉnh
 
-Tóm tắt kết quả buổi hiệu chỉnh frame 0 và frame 12 (số điểm bất đồng ban đầu, các quy ước nhóm đã chốt trong `QUYET_DINH.md`).
-
-...
+Frame 0 và 12: tệp của STT 1, 2, 4, 6 dùng chung một bộ khối (trùng tọa độ); STT 3 và 5 gán riêng. `QUYET_DINH.md` chưa ghi quy ước đã chốt.
 
 ## 3. Số liệu bất đồng trước và sau xử lý
 
-Ghi số dòng trong `khac_biet_p1.csv` và `khac_biet_p2.csv` ở lần ghép đầu tiên và sau khi cả nhóm sửa xong:
-
 | Phase | Số dòng bất đồng ban đầu | Số dòng sau khi xử lý | Loại lỗi gặp nhiều nhất |
 |---|---:|---:|---|
-| Phase 1 (`khac_biet_p1.csv`) | ... | ... | ... |
-| Phase 2 (`khac_biet_p2.csv`) | ... | ... | ... |
+| Phase 1 (`khac_biet_p1.csv`) | 65 | chưa xử lý | Kích thước lệch quá 15% (35) |
+| Phase 2 (`khac_biet_p2.csv`) | 65 | chưa xử lý | Kích thước lệch quá 15% (35) |
 
 ## 4. Ba ca khó nhất
 
-Nêu 3 trường hợp khó nhất nhóm gặp phải (ghi rõ frame, vật / `gid`, các ý kiến khác nhau, cách nhóm chốt và lý do):
+Các ca dưới đây lấy từ số liệu ghép, nhóm chưa chốt:
 
-1. ...
-2. ...
-3. ...
+1. Frame 7–8 (STT 3) chỉ có 6 khối, trong khi frame 6 có 17: cần xem có gán thiếu không.
+2. Frame 6 (STT 2–3): 8 người đi bộ chỉ STT 2 gán.
+3. Frame 12 và 17 (STT 4–5, 5–6): hướng người đi bộ lệch quá 15 độ.
 
 ## 5. Tổng hợp đóng góp
 
@@ -35,6 +31,10 @@ Chi tiết đóng góp của từng thành viên nằm trong [TEAM.md](../../TEA
 
 ## 6. Nếu làm lại (đề xuất bổ sung guideline)
 
-Những quy ước nào nhóm thấy nên bổ sung vào `GUIDELINE.md` hoặc quy trình kiểm chéo để giảm sai lệch giữa các thành viên:
+- Chốt cách đặt hướng mũi tên cho người đi bộ.
+- Thêm quy định cho xe buýt và xe máy.
+- Nhắc kiểm thuộc tính `occlusion`, `truncated` (hiện mọi khối đều là 0 / không).
 
-...
+## Ghi chú Phase 2
+
+`nop_bai/p2/*.json` và `SO_ID.csv` được tạo tự động bằng script từ cuboid Phase 1, không track tay và chưa kiểm tay.

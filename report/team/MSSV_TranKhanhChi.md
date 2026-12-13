@@ -15,14 +15,14 @@
 
 ## 3. Đóng góp cụ thể
 
-- **Hiệu chỉnh (frame 0 và 12):** ...
-- **Phase 1 (cuboid):** ...
+- **Hiệu chỉnh (frame 0 và 12):** tệp Phase 1 có khối ở cả hai frame.
+- **Phase 1 (cuboid):** 66 cuboid ở frame 9–12 (Pedestrian 46, Car 12, Cyclist 4, Truck 4).
 - **Kiểm chéo & sửa lỗi:** ...
-- **Phase 2 (tracking & `gid`):** ...
+- **Phase 2 (tracking & `gid`):** `nop_bai/p2/4.json` được tạo tự động bằng script từ cuboid Phase 1, chưa track tay.
 
 ## 4. Bằng chứng
 
-- Bản gốc cá nhân: `nop_bai/p1/goc/4.json`, `nop_bai/p2/goc/4.json`
+- Bản gốc cá nhân: `nop_bai/p1/goc/4.json`
 - Bản sau sửa: `nop_bai/p1/4.json`, `nop_bai/p2/4.json`
 - Ghi nhận khác (nếu có): `QUYET_DINH.md`, `SO_ID.csv`, `KIEM_CHEO.md`
 
