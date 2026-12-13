@@ -28,4 +28,5 @@
 
 ## 5. Tự đánh giá và bài học rút ra
 
-Thành viên chưa viết phần này.
+- **Tự đánh giá:** đã có khối Phase 1 cho khúc được phân công; còn 26 chỗ lệch ở frame gối (14 lệch kích thước, 5 lệch hướng, 7 chỉ một người gán) chưa sửa.
+- **Bài học:** cần thống nhất kích thước, thống nhất hướng khối, đối chiếu số vật với người kề khúc trước khi bàn giao.
