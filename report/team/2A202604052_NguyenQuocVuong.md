@@ -3,8 +3,8 @@
 ## 1. Thông tin thành viên
 
 - Họ tên: Nguyễn Quốc Vương
-- MSSV: ...
-- Email: ...
+- MSSV: 2A202604052
+- Email: không cung cấp
 - STT trong nhóm (khớp `<số>.json`): 2
 - Khúc phụ trách (frame): 3–6
 - Vai trò được phân công: Giữ sổ ID, ghép tệp, viết báo cáo nhóm
@@ -17,15 +17,15 @@
 
 - **Hiệu chỉnh (frame 0 và 12):** tệp Phase 1 có khối ở cả hai frame.
 - **Phase 1 (cuboid):** 67 cuboid ở frame 3–6 (Pedestrian 47, Car 12, Truck 4, Cyclist 4).
-- **Kiểm chéo & sửa lỗi:** ...
-- **Phase 2 (tracking & `gid`):** `nop_bai/p2/2.json` được tạo tự động bằng script từ cuboid Phase 1, chưa track tay.
+- **Kiểm chéo & sửa lỗi:** chưa kiểm tay. So tự động thấy 19 chỗ lệch ở frame gối của khúc này, chưa sửa (xem `KIEM_CHEO.md`).
+- **Phase 2 (tracking & `gid`):** `nop_bai/p2/2.json` và `p2/goc/2.json` (hai bản giống nhau) được tạo tự động bằng script từ cuboid Phase 1, chưa track tay.
 
 ## 4. Bằng chứng
 
-- Bản gốc cá nhân: `nop_bai/p1/goc/2.json`
+- Bản gốc cá nhân: `nop_bai/p1/goc/2.json`, `nop_bai/p2/goc/2.json` (bản P2 do script tạo)
 - Bản sau sửa: `nop_bai/p1/2.json`, `nop_bai/p2/2.json`
 - Ghi nhận khác (nếu có): `QUYET_DINH.md`, `SO_ID.csv`, `KIEM_CHEO.md`
 
 ## 5. Tự đánh giá và bài học rút ra
 
-...
+Thành viên chưa viết phần này.

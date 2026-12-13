@@ -2,8 +2,8 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm:
-- Lớp / Level:
+- Tên nhóm: chưa ghi trong repo
+- Lớp / Level: K5 · L2L3
 - Repo nhóm: `K5-L2L3-Lab-Day26-1836-SequenceTrackingID`
 
 ## Thành viên
@@ -12,24 +12,25 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 
 | STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ---- | ----- | ------------ | ------- |
-|   1 | Ngo Tri Anh | ... | ... | 0–3   | Trưởng nhóm |
-|   2 | Nguyễn Quốc Vương | ... | ... | 3–6   | Giữ sổ ID, ghép tệp, viết báo cáo nhóm |
-|   3 | Dũng Nguyễn | ... | ... | 6–9   | Giữ guideline |
-|   4 | Trần Khánh Chi | ... | ... | 9–12  | QC |
+|   1 | Ngô Trí Anh | 2A202604053 | không cung cấp | 0–3   | Trưởng nhóm |
+|   2 | Nguyễn Quốc Vương | 2A202604052 | không cung cấp | 3–6   | Giữ sổ ID, ghép tệp, viết báo cáo nhóm |
+|   3 | Nguyễn Tuấn Dũng | 2A202603345 | không cung cấp | 6–9   | Giữ guideline |
+|   4 | Trần Khánh Chi | 2A202603338 | Trankhanhchii20@gmail.com | 9–12  | QC |
 |   5 | Kiều Xuân Bắc | 2A202603317 | Kieubac2006@gmail.com | 12–17 | Kiểm hướng và kích thước |
-|   6 | Nguyễn Thái Dương | ... | ... | 17–24 | Kiểm chỗ nối sau khi ghép |
+|   6 | Nguyễn Thái Dương | 2A202603207 | không cung cấp | 17–24 | Kiểm chỗ nối sau khi ghép |
 
 ## Cá nhân
 
-Mỗi thành viên đồng thời tạo một báo cáo riêng trong `report/team/` theo dạng:
+Báo cáo riêng của từng thành viên:
 
-```text
-report/team/<MSSV>_<HoTen>.md
-```
+- [Ngô Trí Anh](report/team/2A202604053_NgoTriAnh.md)
+- [Nguyễn Quốc Vương](report/team/2A202604052_NguyenQuocVuong.md)
+- [Nguyễn Tuấn Dũng](report/team/2A202603345_NguyenTuanDung.md)
+- [Trần Khánh Chi](report/team/2A202603338_TranKhanhChi.md)
+- [Kiều Xuân Bắc](report/team/2A202603317_KieuXuanBac.md)
+- [Nguyễn Thái Dương](report/team/2A202603207_NguyenThaiDuong.md)
 
-Ví dụ: `report/team/20241234_NguyenVanAn.md`.
-
-### STT 1: Ngo Tri Anh
+### STT 1: Ngô Trí Anh
 
 - **STT & khúc phụ trách:** 1, frame 0–3
 - **Vai trò & phần việc cụ thể:** Trưởng nhóm: `TEAM.md`, quản lý repo, nộp form Phase 1; gán và tracking khúc của mình; kiểm chéo khúc người 2.
@@ -41,7 +42,7 @@ Ví dụ: `report/team/20241234_NguyenVanAn.md`.
 - **Vai trò & phần việc cụ thể:** Giữ sổ ID (`SO_ID.csv`), ghép tệp và tự kiểm (`tools/ghep.py`, `tools/kiem_tra.py`), viết `report/team/group_report.md`; gán và tracking khúc của mình; kiểm chéo khúc người 3.
 - **Bằng chứng:** `nop_bai/p1/goc/2.json`, `nop_bai/p2/goc/2.json`, các dòng đã ghi trong `QUYET_DINH.md` / `KIEM_CHEO.md` / `SO_ID.csv`.
 
-### STT 3: Dũng Nguyễn
+### STT 3: Nguyễn Tuấn Dũng
 
 - **STT & khúc phụ trách:** 3, frame 6–9
 - **Vai trò & phần việc cụ thể:** Giữ guideline (`QUYET_DINH.md`); gán và tracking khúc của mình; kiểm chéo khúc người 4.
